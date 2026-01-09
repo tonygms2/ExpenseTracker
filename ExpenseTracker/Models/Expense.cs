@@ -11,8 +11,9 @@ namespace ExpenseTracker.Models
         [Key]
         public int Id { get; set; }
         [Required(ErrorMessage = "Please enter a title")]
-        public string Title { get; set; }
+        public string Title { get; set; }  
         [Required]
+
         [Range(0.01,1000000,ErrorMessage ="Amount must be greater than 0.")]
         public decimal Amount { get; set; }
         [Required]
